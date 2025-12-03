@@ -1,0 +1,4 @@
+{
+  "name": "Sample Project Calendar",
+  "description": "A Google-Calendar-like monthly view with an Add Event modal, color tagging, and Gemini-powered smart event creation."
+}

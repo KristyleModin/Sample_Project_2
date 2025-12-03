@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample Project Calendar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: '#FF69B4', // Pink
+              accent: '#3B82F6', // Blue
+              page: '#F5F8FB',
+              card: '#FFFFFF',
+              text: {
+                primary: '#111827',
+                muted: '#6B7280',
+              },
+              event: {
+                blue: '#3B82F6',
+                green: '#10B981',
+                amber: '#F59E0B',
+                red: '#EF4444',
+                purple: '#8B5CF6',
+              }
+            },
+            boxShadow: {
+              'subtle': '0 2px 8px rgba(0, 0, 0, 0.08)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #F5F8FB;
+        color: #111827;
+      }
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Development: set runtime CDN URL for the Gemini SDK and optional API key.
+      // If you do not want to call the API during development, leave API key empty.
+      window.__GENAI_URL = "https://aistudiocdn.com/@google/genai@^1.30.0";
+      window.__API_KEY = ""; // set your key for local testing if desired
+    </script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
